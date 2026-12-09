@@ -22,22 +22,3 @@ financial services.
 
 **Nuance Communications** — Software Developer · 1 yr
 - Internal tooling and automation for speech/NLP teams.
-
----
-
-## Skills
-
-`Go` `Ruby` `Python` `Java` `JavaScript` · `AWS` `GCP` `Kubernetes`
-`Docker` `Terraform` · `Kafka` `Elasticsearch` `PostgreSQL` · `gRPC`
-`Buf` `Temporal` · `Datadog` · `Claude Code` `MCP`
-
----
-
-## Living Projects [wai-lau.net](https://wai-lau.net/)
-- **[exec-fn](https://github.com/wai-lau/exec-fn)** — Self-hosted planning assistant. FastAPI + Claude
-  pipeline: kanban, day-planner timeline, nudge loop.
-- **[hosaka](https://wai-lau.net/hosaka)** — Local near-real-time TTS:
-  Kokoro presets + Chatterbox voice cloning + Parler baking, on an
-  RTX 5070 Ti.
-- **[nightfall](https://wai-lau.net/nightfall)** — Browser cyberpunk
-  RPG. TypeScript + React + Webpack.
