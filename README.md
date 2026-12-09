@@ -2,8 +2,7 @@
 
 **Senior Software Engineer — Infrastructure & Platform** · Montréal, QC
 
-I work on distributed systems, infrastructure deployment, and high-throughput
-financial services.
+For work, I build high-throughput, low-latency platforms for commerce and finance.
 
 ---
 
